@@ -38,14 +38,14 @@ Then run `/mcp`, authenticate **lawdiver**, and try:
 ## Authentication
 
 - **Preferred:** OAuth through `/mcp` after enabling the plugin (no key paste).
-- **Manual (Claude Code only):** API key header — see https://lawdiver.com/products/mcp
+- **Manual (Claude Code only):** API key header — see https://lawdiver.com/connectors
 
 Create an account at https://lawdiver.com if you do not already have one.
 
 ## Documentation
 
-- Product / MCP setup: https://lawdiver.com/products/mcp
-- Claude connect guide: https://lawdiver.com/products/mcp/connect-claude
+- Product / MCP setup: https://lawdiver.com/connectors
+- Claude connect guide: https://lawdiver.com/connectors/connect-claude
 - Privacy: https://lawdiver.com/privacy
 - Terms: https://lawdiver.com/terms
 

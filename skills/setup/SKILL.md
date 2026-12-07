@@ -36,5 +36,5 @@ Ask: â€œUsing LawDiver, is Chevron still good law? Open the case in the viewer.â
 
 ## Do not
 
-- Paste long-lived API keys into chat unless the user explicitly chooses the manual Claude Code header flow documented at https://lawdiver.com/products/mcp
+- Paste long-lived API keys into chat unless the user explicitly chooses the manual Claude Code header flow documented at https://lawdiver.com/connectors
 - Claim tools work before authentication succeeds
